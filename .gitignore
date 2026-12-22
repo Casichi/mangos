@@ -1,0 +1,10 @@
+# Dependencias
+node_modules
+
+# Build de producción
+dist
+
+# Archivos locales / del sistema
+*.local
+.DS_Store
+npm-debug.log*

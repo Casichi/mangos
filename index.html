@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Nombre de tu negocio] | Mangos frescos directo del productor</title>
+  <meta name="description" content="Mangos frescos directo del productor: Ataulfo, Manila y Kent cosechados del día y entregados a domicilio en [Tu ciudad]. Haz tu pedido por WhatsApp.">
+  <meta name="theme-color" content="#FFF7E6">
+
+  <!-- Vista previa al compartir el enlace en WhatsApp o redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="[Nombre de tu negocio] | Mangos frescos directo del productor">
+  <meta property="og:description" content="Cosecha del día, sin intermediarios y a domicilio en [Tu ciudad]. Pide tus mangos por WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Favicon con el símbolo de la marca (SVG en línea, sin archivos extra) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='18' fill='%23FFC83D' stroke='%23123F2C' stroke-width='4'/%3E%3Cpath d='M16 42c-2-10 4-20 14-23 8-3 14 2 13 10-1 10-8 19-18 20-5 .5-8.5-1.5-9-7Z' fill='%23FF7A2F' stroke='%23123F2C' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M38 19c3-6 9-9 16-8-2 7-8 10-16 10Z' fill='%232F8F5B' stroke='%23123F2C' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Preconexiones para cargar fuentes e imágenes antes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <!-- Tipografías: Fraunces (títulos editoriales) + DM Sans (texto e interfaz) -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,600..900;1,9..144,600..900&display=swap" rel="stylesheet">
+
+  <!-- Vite: punto de entrada. Importa Tailwind + estilos (/src/style.css) y la lógica (/src/main.js) -->
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body class="font-sans">
+  <!-- Enlace para saltar directo al contenido (accesibilidad) -->
+  <a href="#variedades" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:border-2 focus:border-leaf focus:bg-mango focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-leaf">Saltar al contenido</a>
+
+  <!-- ============================================================
+       1. NAVBAR FIJA
+       ============================================================ -->
+  <header id="siteHeader" class="site-header sticky top-0 z-50 border-b-2 border-leaf/10 bg-paper/90 backdrop-blur-md">
+    <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-3 px-5 sm:px-8">
+
+      <!-- Marca -->
+      <a href="#inicio" class="flex min-w-0 items-center gap-2.5 sm:gap-3" aria-label="Ir al inicio de [Nombre de tu negocio]">
+        <svg viewBox="0 0 64 64" class="h-9 w-9 shrink-0 sm:h-10 sm:w-10" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="18" fill="#FFC83D" stroke="#123F2C" stroke-width="3.5"/>
+          <path d="M18.5 41.5c-2-9.5 3-19.5 12.2-23.4 8-3.4 14.8.8 14.8 9.6 0 10.4-7 20.2-16.6 21.3-5.8.7-9.7-1.6-10.4-7.5Z" fill="#FF7A2F" stroke="#123F2C" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M38.5 18.5c2.6-6.2 8.7-9.7 15.5-9.5-1.6 7.2-7.4 11.8-15.1 12.2" fill="#2F8F5B" stroke="#123F2C" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M37.8 21.4c-.6-4.7.6-8.8 3.2-12.8" fill="none" stroke="#123F2C" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <span class="min-w-0">
+          <span class="block truncate font-display text-[0.98rem] font-extrabold leading-none tracking-tight text-leaf sm:text-[1.2rem]" data-config="businessName">[Nombre de tu negocio]</span>
+          <span class="mt-1.5 hidden text-[10.5px] font-bold leading-none tracking-wide text-leaf/60 sm:block">Mangos frescos del productor</span>
+        </span>
+      </a>
+
+      <!-- Enlaces de escritorio -->
+      <nav class="hidden items-center gap-7 lg:flex" aria-label="Navegación principal">
+        <a href="#variedades" data-nav class="nav-link text-sm font-bold text-leaf/70 transition-colors hover:text-leaf">Variedades</a>
+        <a href="#beneficios" data-nav class="nav-link text-sm font-bold text-leaf/70 transition-colors hover:text-leaf">Beneficios</a>
+        <a href="#pedidos" data-nav class="nav-link text-sm font-bold text-leaf/70 transition-colors hover:text-leaf">Pedidos</a>
+        <a href="#contacto" data-nav class="nav-link text-sm font-bold text-leaf/70 transition-colors hover:text-leaf">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- CTA de escritorio -->
+        <a href="#" data-wa-msg="Hola, {negocio}. Vi su página y quiero hacer un pedido de mangos. ¿Me ayudan?" class="btn-pop hidden items-center gap-2 rounded-full border-2 border-leaf bg-mango px-4 py-2.5 text-sm font-bold text-leaf shadow-[3px_3px_0_0_#123F2C] lg:inline-flex">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pide por WhatsApp
+        </a>
+
+        <!-- Botón de menú móvil -->
+        <button id="menuBtn" type="button" class="grid h-11 w-11 place-items-center rounded-full border-2 border-leaf bg-paper text-leaf lg:hidden" aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menú">
+          <svg class="icon-open h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" hidden><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel de navegación móvil -->
+    <div id="mobileMenu" class="mobile-menu absolute inset-x-0 top-full max-h-[calc(100dvh-4.25rem)] overflow-y-auto border-b-2 border-leaf bg-paper lg:hidden" hidden>
+      <nav class="mx-auto flex max-w-7xl flex-col px-5 pb-6 pt-2 sm:px-8" aria-label="Navegación móvil">
+        <a href="#variedades" data-nav class="mobile-link">Variedades <svg class="h-5 w-5 shrink-0 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="#beneficios" data-nav class="mobile-link">Beneficios <svg class="h-5 w-5 shrink-0 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="#pedidos" data-nav class="mobile-link">Pedidos <svg class="h-5 w-5 shrink-0 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="#contacto" data-nav class="mobile-link">Contacto <svg class="h-5 w-5 shrink-0 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="#" data-wa-msg="Hola, {negocio}. Vi su página y quiero hacer un pedido de mangos. ¿Me ayudan?" class="btn-pop mt-5 inline-flex items-center justify-center gap-2.5 rounded-full border-2 border-leaf bg-orange px-5 py-3.5 text-base font-bold text-leaf shadow-[4px_4px_0_0_#123F2C]">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Hacer pedido por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Fondo suavemente oscurecido cuando el menú móvil está abierto -->
+  <div id="menuBackdrop" class="fixed inset-0 z-40 bg-leaf/45 backdrop-blur-[2px] lg:hidden" hidden></div>
+
+  <main id="inicio">
+    <!-- ============================================================
+         2. HERO PRINCIPAL
+         ============================================================ -->
+    <section class="relative overflow-hidden pb-16 pt-9 sm:pt-12 md:pb-24 lg:pt-14">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-8 xl:gap-12">
+
+          <!-- Columna de texto -->
+          <div class="relative z-10 text-center lg:text-left">
+            <p class="inline-flex items-center gap-2 rounded-full border-2 border-leaf bg-paper px-3.5 py-1.5 text-xs font-bold text-leaf sm:text-[13px]">
+              <span class="h-2.5 w-2.5 shrink-0 rounded-full border-2 border-leaf bg-orange" aria-hidden="true"></span>
+              Cosecha de hoy <span class="text-leaf/45" aria-hidden="true">·</span> <span data-config="city">[Tu ciudad]</span>
+            </p>
+
+            <h1 class="headline mt-6 text-[clamp(2.25rem,11.2vw,4.25rem)] font-extrabold text-leaf lg:text-[clamp(3.3rem,5.9vw,4.75rem)]">
+              Mangos que aún<br>
+              saben <span class="relative inline-block font-semibold italic">a árbol.
+                <!-- Trazo naranja bajo "a árbol" -->
+                <svg class="absolute -bottom-2 left-0 h-3 w-full overflow-visible text-orange sm:-bottom-3 sm:h-4" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M4 10.5C42 4.5 105 2.5 216 7.5" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+
+            <p class="mx-auto mt-6 max-w-[34rem] text-[1.05rem] leading-relaxed text-leaf/75 sm:text-lg lg:mx-0">
+              Cosechados a mano y enviados el mismo día, directo del productor a tu mesa. Sin intermediarios y sin cámaras de maduración.
+            </p>
+
+            <!-- Llamadas a la acción -->
+            <div class="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center lg:justify-start">
+              <a href="#" data-wa-msg="Hola, {negocio}. Vi su página y quiero hacer un pedido de mangos. ¿Me ayudan?" class="btn-pop inline-flex items-center justify-center gap-2 rounded-full border-2 border-leaf bg-orange px-4 py-4 text-[15px] font-bold leading-tight text-leaf shadow-[5px_5px_0_0_#123F2C] sm:gap-2.5 sm:px-7 sm:text-lg">
+                <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 sm:h-6 sm:w-6" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Hacer pedido por WhatsApp
+              </a>
+              <a href="#variedades" class="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-base font-bold text-leaf underline decoration-mango decoration-[3px] underline-offset-[6px] transition-colors hover:decoration-orange">
+                Ver variedades
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></svg>
+              </a>
+            </div>
+
+            <!-- Pequeñas garantías -->
+            <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-semibold text-leaf/80 lg:justify-start">
+              <li class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 6.8"/></svg>
+                Precio de productor
+              </li>
+              <li class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 6.8"/></svg>
+                Sin mínimo de compra
+              </li>
+              <li class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 6.8"/></svg>
+                Entrega a domicilio
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna visual -->
+          <div class="relative">
+            <div class="hero-visual relative mx-auto w-full max-w-[430px] pb-8 pl-5 sm:max-w-[470px] lg:mx-0 lg:ml-auto lg:max-w-[520px] lg:pl-8">
+
+              <!-- Sol de rayos detrás de la foto -->
+              <div class="sunburst absolute left-1/2 top-1/2 aspect-square w-[106%] -translate-x-1/2 -translate-y-1/2 rounded-full" aria-hidden="true"></div>
+
+              <!-- Foto enmarcada como etiqueta de frutería -->
+              <div class="relative ml-auto w-[86%] rotate-[2deg] rounded-[2.25rem] border-2 border-leaf bg-paper p-2.5 shadow-[10px_10px_0_0_#123F2C] sm:p-3">
+                <div class="overflow-hidden rounded-[1.75rem] border-2 border-leaf bg-mango/30">
+                  <img
+                    src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=900&h=1125&q=80"
+                    alt="Montón de mangos maduros en tonos amarillo, naranja y rojo recién cosechados"
+                    width="900" height="1125" fetchpriority="high" decoding="async"
+                    class="aspect-[4/5] w-full object-cover">
+                </div>
+              </div>
+
+              <!-- Sello giratorio -->
+              <div class="absolute left-0 top-4 grid h-24 w-24 place-items-center rounded-full border-2 border-leaf bg-paper shadow-[4px_4px_0_0_#123F2C] sm:h-28 sm:w-28 lg:top-10">
+                <svg viewBox="0 0 100 100" class="seal-spin absolute inset-0 h-full w-full" aria-hidden="true">
+                  <defs>
+                    <path id="sealCircle" d="M50,50 m-36.5,0 a36.5,36.5 0 1,1 73,0 a36.5,36.5 0 1,1 -73,0"/>
+                  </defs>
+                  <text class="fill-leaf font-sans text-[8.2px] font-bold" style="letter-spacing: 0.55px;">
+                    <textPath href="#sealCircle" startOffset="0">COSECHA DEL DÍA · SIN INTERMEDIARIOS · </textPath>
+                  </text>
+                </svg>
+                <svg viewBox="0 0 48 48" class="relative h-9 w-9 sm:h-10 sm:w-10" aria-hidden="true">
+                  <path d="M8 30c0-8 6-15 14-16 6-.8 10 2.5 10 8 0 8-6 15-14 16-6 .7-10-2-10-8Z" fill="#FF7A2F" stroke="#123F2C" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M29 15c2-4.5 6-7 11-7-1 5-5 8.5-10.5 9" fill="#2F8F5B" stroke="#123F2C" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M28.5 17c0-3 .8-5.8 2.5-8.5" fill="none" stroke="#123F2C" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <!-- Etiqueta de precio -->
+              <div class="absolute bottom-0 right-0 rotate-[-2deg] rounded-2xl border-2 border-leaf bg-mango px-4 py-3 shadow-[4px_4px_0_0_#123F2C] sm:bottom-1 sm:px-5">
+                <p class="text-[11px] font-bold leading-none text-leaf/75">Desde</p>
+                <p class="headline mt-1.5 text-[1.75rem] font-extrabold leading-none tracking-[-0.01em] text-leaf"><span class="mr-0.5">$</span><span data-price-min>38</span> <span class="font-sans text-xs font-bold tracking-normal">/ kg</span></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta deslizante con los diferenciadores -->
+    <div class="ticker relative overflow-hidden border-y-2 border-leaf bg-leaf py-3.5" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-group">
+          <span class="ticker-item">Cosecha del día</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Directo del productor</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item" style="color: var(--mango);">Sin intermediarios</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Entrega a domicilio</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Precio justo</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+        </div>
+        <!-- Copia idéntica para que el desplazamiento sea continuo -->
+        <div class="marquee-group">
+          <span class="ticker-item">Cosecha del día</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Directo del productor</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item" style="color: var(--mango);">Sin intermediarios</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Entrega a domicilio</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+          <span class="ticker-item">Precio justo</span>
+          <svg class="ticker-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 5.6 4.4 9.3 10 10-5.6.7-9.3 4.4-10 10-.7-5.6-4.4-9.3-10-10 5.6-.7 9.3-4.4 10-10Z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         3. NUESTRAS VARIEDADES
+         ============================================================ -->
+    <section id="variedades" class="relative overflow-hidden bg-cream py-20 md:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+
+        <div class="grid gap-6 lg:grid-cols-[1fr_0.68fr] lg:items-end">
+          <div>
+            <span class="chip"><span class="h-1.5 w-1.5 rounded-full bg-orange" aria-hidden="true"></span>Nuestras variedades</span>
+            <h2 class="headline mt-5 max-w-2xl text-[clamp(2.1rem,4.6vw,3.5rem)] font-extrabold text-leaf">
+              Tres variedades. <span class="font-semibold italic">Una sola regla:</span> que sepa a mango.
+            </h2>
+          </div>
+          <p class="max-w-md text-base leading-relaxed text-leaf/75 sm:text-lg lg:justify-self-end lg:pb-1.5">
+            Cada temporada tiene su favorita. Estas son las que hoy salen de la huerta; si buscas una en especial, pregúntanos por WhatsApp.
+          </p>
+        </div>
+
+        <!-- Tarjetas: en móvil van apiladas, en tablet son filas horizontales y en escritorio, 3 columnas -->
+        <div class="mt-12 grid items-start gap-8 lg:mt-16 lg:grid-cols-3 lg:gap-8">
+
+          <!-- Mango Ataulfo -->
+          <article class="variety-card group flex flex-col rounded-[2rem] border-2 border-leaf bg-paper p-3 md:flex-row md:items-stretch md:gap-2 md:p-3.5 lg:flex-col lg:gap-0 lg:p-3" style="--card-shadow: #FFC83D;">
+            <div class="relative overflow-hidden rounded-[1.45rem] border-2 border-leaf bg-mango/30 md:w-[41%] md:shrink-0 lg:w-auto">
+              <div class="aspect-[4/3] overflow-hidden md:absolute md:inset-0 md:aspect-auto lg:relative lg:inset-auto lg:aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80"
+                  alt="Mango Ataulfo amarillo cortado en cubos sobre una superficie blanca"
+                  width="800" height="600" loading="lazy" decoding="async"
+                  class="h-full w-full object-cover">
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border-2 border-leaf bg-mango px-3 py-1 text-xs font-bold text-leaf">La más dulce</span>
+            </div>
+
+            <div class="flex flex-1 flex-col px-2.5 pb-2 pt-5 sm:px-3 md:justify-center md:px-4 md:pb-4 md:pt-4 lg:justify-start lg:px-2.5 lg:pb-2 lg:pt-5">
+              <h3 class="headline text-[1.9rem] font-extrabold leading-none text-leaf">Mango Ataulfo</h3>
+              <p class="mt-3 text-[15px] leading-relaxed text-leaf/75">Pulpa cremosa y sin fibra, con notas de miel. La favorita de los niños (y de los no tan niños).</p>
+              <ul class="mt-4 flex flex-wrap gap-2 text-xs font-bold text-leaf" aria-label="Características del mango Ataulfo">
+                <li class="rounded-full bg-peach px-2.5 py-1">Sin fibra</li>
+                <li class="rounded-full bg-peach px-2.5 py-1">Muy dulce</li>
+              </ul>
+
+              <div class="mt-6 flex items-end justify-between gap-3 border-t-2 border-dashed border-leaf/20 pt-4">
+                <p class="headline text-[2rem] font-extrabold leading-none tracking-[-0.01em] text-leaf"><span class="mr-0.5">$</span><span data-price="ataulfo.kg">45</span><span class="font-sans text-sm font-bold tracking-normal text-leaf/70"> / kg</span></p>
+                <p class="pb-0.5 text-right text-[11px] font-bold leading-tight text-leaf/80">Caja de 10 kg<br><span class="text-[13px] text-leaf">$<span data-price="ataulfo.box">400</span></span></p>
+              </div>
+              <button type="button" data-pick="Mango Ataulfo" class="btn-pop mt-5 flex w-full items-center justify-between gap-2 rounded-full border-2 border-leaf bg-cream px-5 py-2.5 text-left text-[15px] font-bold text-leaf shadow-[3px_3px_0_0_#123F2C] hover:bg-mango">
+                Pedir Ataulfo
+                <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-leaf bg-paper"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Mango Manila -->
+          <article class="variety-card group flex flex-col rounded-[2rem] border-2 border-leaf bg-paper p-3 md:flex-row md:items-stretch md:gap-2 md:p-3.5 lg:mt-10 lg:flex-col lg:gap-0 lg:p-3" style="--card-shadow: #FF9A5C;">
+            <div class="relative overflow-hidden rounded-[1.45rem] border-2 border-leaf bg-peach md:w-[41%] md:shrink-0 lg:w-auto">
+              <div class="aspect-[4/3] overflow-hidden md:absolute md:inset-0 md:aspect-auto lg:relative lg:inset-auto lg:aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80"
+                  alt="Mangos Manila maduros con cáscara roja, amarilla y verde"
+                  width="800" height="600" loading="lazy" decoding="async"
+                  class="h-full w-full object-cover">
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border-2 border-leaf bg-peach px-3 py-1 text-xs font-bold text-leaf">Un clásico</span>
+            </div>
+
+            <div class="flex flex-1 flex-col px-2.5 pb-2 pt-5 sm:px-3 md:justify-center md:px-4 md:pb-4 md:pt-4 lg:justify-start lg:px-2.5 lg:pb-2 lg:pt-5">
+              <h3 class="headline text-[1.9rem] font-extrabold leading-none text-leaf">Mango Manila</h3>
+              <p class="mt-3 text-[15px] leading-relaxed text-leaf/75">Aromático, muy jugoso y con el dulzor justo. Perfecto para licuados, postres o comerlo a mordidas.</p>
+              <ul class="mt-4 flex flex-wrap gap-2 text-xs font-bold text-leaf" aria-label="Características del mango Manila">
+                <li class="rounded-full bg-peach px-2.5 py-1">Aromático</li>
+                <li class="rounded-full bg-peach px-2.5 py-1">Muy jugoso</li>
+              </ul>
+
+              <div class="mt-6 flex items-end justify-between gap-3 border-t-2 border-dashed border-leaf/20 pt-4">
+                <p class="headline text-[2rem] font-extrabold leading-none tracking-[-0.01em] text-leaf"><span class="mr-0.5">$</span><span data-price="manila.kg">38</span><span class="font-sans text-sm font-bold tracking-normal text-leaf/70"> / kg</span></p>
+                <p class="pb-0.5 text-right text-[11px] font-bold leading-tight text-leaf/80">Caja de 10 kg<br><span class="text-[13px] text-leaf">$<span data-price="manila.box">350</span></span></p>
+              </div>
+              <button type="button" data-pick="Mango Manila" class="btn-pop mt-5 flex w-full items-center justify-between gap-2 rounded-full border-2 border-leaf bg-cream px-5 py-2.5 text-left text-[15px] font-bold text-leaf shadow-[3px_3px_0_0_#123F2C] hover:bg-mango">
+                Pedir Manila
+                <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-leaf bg-paper"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Mango Kent -->
+          <article class="variety-card group flex flex-col rounded-[2rem] border-2 border-leaf bg-paper p-3 md:flex-row md:items-stretch md:gap-2 md:p-3.5 lg:flex-col lg:gap-0 lg:p-3" style="--card-shadow: #2F8F5B;">
+            <div class="relative overflow-hidden rounded-[1.45rem] border-2 border-leaf bg-[#DDEEC9] md:w-[41%] md:shrink-0 lg:w-auto">
+              <div class="aspect-[4/3] overflow-hidden md:absolute md:inset-0 md:aspect-auto lg:relative lg:inset-auto lg:aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80"
+                  alt="Tazón lleno de mangos Kent verdes y amarillos sobre una mesa de madera"
+                  width="800" height="600" loading="lazy" decoding="async"
+                  class="h-full w-full object-cover">
+              </div>
+              <span class="absolute left-3 top-3 rounded-full border-2 border-leaf bg-[#DDEEC9] px-3 py-1 text-xs font-bold text-leaf">La más rendidora</span>
+            </div>
+
+            <div class="flex flex-1 flex-col px-2.5 pb-2 pt-5 sm:px-3 md:justify-center md:px-4 md:pb-4 md:pt-4 lg:justify-start lg:px-2.5 lg:pb-2 lg:pt-5">
+              <h3 class="headline text-[1.9rem] font-extrabold leading-none text-leaf">Mango Kent</h3>
+              <p class="mt-3 text-[15px] leading-relaxed text-leaf/75">Grande, de pulpa firme y muy jugosa. Aguanta bien el viaje y rinde muchísimo en la cocina.</p>
+              <ul class="mt-4 flex flex-wrap gap-2 text-xs font-bold text-leaf" aria-label="Características del mango Kent">
+                <li class="rounded-full bg-[#DDEEC9] px-2.5 py-1">Pulpa firme</li>
+                <li class="rounded-full bg-[#DDEEC9] px-2.5 py-1">Muy jugoso</li>
+              </ul>
+
+              <div class="mt-6 flex items-end justify-between gap-3 border-t-2 border-dashed border-leaf/20 pt-4">
+                <p class="headline text-[2rem] font-extrabold leading-none tracking-[-0.01em] text-leaf"><span class="mr-0.5">$</span><span data-price="kent.kg">42</span><span class="font-sans text-sm font-bold tracking-normal text-leaf/70"> / kg</span></p>
+                <p class="pb-0.5 text-right text-[11px] font-bold leading-tight text-leaf/80">Caja de 10 kg<br><span class="text-[13px] text-leaf">$<span data-price="kent.box">390</span></span></p>
+              </div>
+              <button type="button" data-pick="Mango Kent" class="btn-pop mt-5 flex w-full items-center justify-between gap-2 rounded-full border-2 border-leaf bg-cream px-5 py-2.5 text-left text-[15px] font-bold text-leaf shadow-[3px_3px_0_0_#123F2C] hover:bg-mango">
+                Pedir Kent
+                <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-leaf bg-paper"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. POR QUÉ ELEGIRNOS
+         ============================================================ -->
+    <section id="beneficios" class="section-dark relative overflow-hidden bg-leaf py-20 text-cream md:py-28">
+      <!-- Textura de puntitos -->
+      <div class="pointer-events-none absolute inset-0 bg-dots-light opacity-50" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+
+          <!-- Columna izquierda: título y nota para mayoreo -->
+          <div>
+            <span class="chip"><span class="h-1.5 w-1.5 rounded-full bg-orange" aria-hidden="true"></span>Por qué elegirnos</span>
+            <h2 class="headline mt-5 text-[clamp(2.1rem,4.6vw,3.5rem)] font-extrabold text-cream">
+              Menos intermediarios. <span class="font-semibold italic text-mango">Más mango</span> en su punto.
+            </h2>
+            <p class="mt-5 max-w-md text-base leading-relaxed text-cream/80 sm:text-lg">
+              Trabajamos de la mano con productores de la región y organizamos cada pedido para que llegue fresco a tu puerta, sin días de bodega ni vueltas innecesarias.
+            </p>
+
+            <div class="mt-9 max-w-md rounded-[1.6rem] border-2 border-cream/20 bg-cream/[0.07] p-5 sm:p-6">
+              <p class="headline text-[1.45rem] font-bold italic leading-snug text-cream">¿Tienes un restaurante, tienda o evento?</p>
+              <p class="mt-2 text-sm leading-relaxed text-cream/75">Armamos pedidos al mayoreo con entrega programada.</p>
+              <a href="#" data-wa-msg="Hola, {negocio}. Quiero cotizar mangos al mayoreo para mi negocio o evento." class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-mango underline decoration-mango/50 decoration-2 underline-offset-4 transition-colors hover:text-orange hover:decoration-orange">
+                Pedir cotización por WhatsApp
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna derecha: los tres puntos clave -->
+          <ul class="divide-y-2 divide-cream/15">
+
+            <li class="grid grid-cols-[auto_1fr] gap-5 pb-7 sm:gap-7 sm:pb-8">
+              <span class="grid h-14 w-14 place-items-center rounded-2xl border-2 border-leaf bg-mango text-leaf shadow-[4px_4px_0_0_#0A2B1D] sm:h-16 sm:w-16" aria-hidden="true">
+                <!-- Sol: cosecha del día -->
+                <svg class="h-7 w-7 sm:h-8 sm:w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2.5V5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12H5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="headline text-[1.65rem] font-extrabold leading-tight text-cream sm:text-[1.9rem]">Cosecha del día</h3>
+                <p class="mt-2 max-w-xl text-[15px] leading-relaxed text-cream/75 sm:text-base">Cortamos por la mañana y empacamos el mismo día. Lo que llega a tu mesa no lleva días dando vueltas en un camión.</p>
+              </div>
+            </li>
+
+            <li class="grid grid-cols-[auto_1fr] gap-5 py-7 sm:gap-7 sm:py-8">
+              <span class="grid h-14 w-14 place-items-center rounded-2xl border-2 border-leaf bg-mango text-leaf shadow-[4px_4px_0_0_#0A2B1D] sm:h-16 sm:w-16" aria-hidden="true">
+                <!-- Manos que se saludan: trato directo -->
+                <svg class="h-7 w-7 sm:h-8 sm:w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m11 17 2 2a1 1 0 1 0 3-3"/>
+                  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/>
+                  <path d="m21 3 1 11h-2"/>
+                  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/>
+                  <path d="M3 4h8"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="headline text-[1.65rem] font-extrabold leading-tight text-cream sm:text-[1.9rem]">Sin intermediarios</h3>
+                <p class="mt-2 max-w-xl text-[15px] leading-relaxed text-cream/75 sm:text-base">Compras directo a quien cultiva. Tú pagas un precio justo y el productor se queda con lo que le corresponde.</p>
+              </div>
+            </li>
+
+            <li class="grid grid-cols-[auto_1fr] gap-5 pt-7 sm:gap-7 sm:pt-8">
+              <span class="grid h-14 w-14 place-items-center rounded-2xl border-2 border-leaf bg-mango text-leaf shadow-[4px_4px_0_0_#0A2B1D] sm:h-16 sm:w-16" aria-hidden="true">
+                <!-- Camión: envío a domicilio -->
+                <svg class="h-7 w-7 sm:h-8 sm:w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+                  <path d="M15 18H9"/>
+                  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+                  <circle cx="17" cy="18" r="2"/>
+                  <circle cx="7" cy="18" r="2"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="headline text-[1.65rem] font-extrabold leading-tight text-cream sm:text-[1.9rem]">Envíos a domicilio</h3>
+                <p class="mt-2 max-w-xl text-[15px] leading-relaxed text-cream/75 sm:text-base">Llevamos tu pedido a tu casa u oficina en <span data-config="city">[Tu ciudad]</span> y alrededores. Coordinamos día y hora por WhatsApp.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PEDIDO RÁPIDO (FORMULARIO → WHATSAPP)
+         ============================================================ -->
+    <section id="pedidos" class="relative bg-peach py-20 md:py-28">
+      <!-- Aros decorativos planos (con su propio overflow para no afectar la columna sticky) -->
+      <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full border-[28px] border-mango/50"></div>
+        <div class="absolute -bottom-28 -left-24 h-72 w-72 rounded-full border-[28px] border-orange/15"></div>
+      </div>
+
+      <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="grid gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:items-start lg:gap-16">
+
+          <!-- Columna izquierda: explicación paso a paso -->
+          <div class="lg:sticky lg:top-28">
+            <span class="chip"><span class="h-1.5 w-1.5 rounded-full bg-orange" aria-hidden="true"></span>Pedido rápido</span>
+            <h2 class="headline mt-5 text-[clamp(2.1rem,4.6vw,3.5rem)] font-extrabold text-leaf">
+              Pide en un minuto. <span class="font-semibold italic">Nosotros hacemos el resto.</span>
+            </h2>
+            <p class="mt-5 max-w-md text-base leading-relaxed text-leaf/75 sm:text-lg">
+              Elige tu variedad, dinos cuánto necesitas y te confirmamos todo por WhatsApp. Sin apps, sin registros y sin llamadas eternas.
+            </p>
+
+            <ol class="mt-8 max-w-md space-y-5">
+              <li class="flex gap-4">
+                <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-leaf bg-mango text-sm font-bold text-leaf" aria-hidden="true">1</span>
+                <div>
+                  <p class="font-bold leading-snug text-leaf">Elige tu variedad y cantidad.</p>
+                  <p class="mt-0.5 text-sm leading-relaxed text-leaf/70">Ataulfo, Manila o Kent, por kilos o por caja.</p>
+                </div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-leaf bg-mango text-sm font-bold text-leaf" aria-hidden="true">2</span>
+                <div>
+                  <p class="font-bold leading-snug text-leaf">Dinos a dónde lo llevamos.</p>
+                  <p class="mt-0.5 text-sm leading-relaxed text-leaf/70">Tu nombre y dirección; coordinamos día y hora.</p>
+                </div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-leaf bg-mango text-sm font-bold text-leaf" aria-hidden="true">3</span>
+                <div>
+                  <p class="font-bold leading-snug text-leaf">Confirma tu pedido en WhatsApp.</p>
+                  <p class="mt-0.5 text-sm leading-relaxed text-leaf/70">Te respondemos con total, disponibilidad y entrega.</p>
+                </div>
+              </li>
+            </ol>
+
+            <p class="mt-8 text-sm text-leaf/75">
+              ¿Prefieres escribirnos directo?
+              <a href="#" data-wa-msg="Hola, {negocio}. Quiero hacer un pedido de mangos y tengo algunas preguntas." class="font-bold text-leaf underline decoration-orange decoration-2 underline-offset-4 transition-colors hover:text-orange">Abrir WhatsApp</a>
+            </p>
+          </div>
+
+          <!-- Columna derecha: tarjeta con el formulario -->
+          <div class="relative rounded-[2rem] border-2 border-leaf bg-paper p-5 shadow-[10px_10px_0_0_#123F2C] sm:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="headline text-[1.95rem] font-extrabold leading-none text-leaf sm:text-[2.2rem]">Arma tu pedido</h3>
+                <p class="mt-2 text-sm leading-relaxed text-leaf/70">Completa los campos y te llevamos a WhatsApp con todo escrito.</p>
+              </div>
+              <span class="hidden h-12 w-12 shrink-0 place-items-center rounded-2xl border-2 border-leaf bg-mango text-leaf sm:grid" aria-hidden="true">
+                <!-- Portapapeles -->
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="2.5" width="8" height="4" rx="1"/>
+                  <path d="M16 4.5h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2h2"/>
+                  <path d="M9 12h6M9 16h4"/>
+                </svg>
+              </span>
+            </div>
+
+            <form id="orderForm" class="mt-6 space-y-4" autocomplete="on">
+
+              <!-- Nombre -->
+              <div>
+                <label for="nombre" class="form-label">Nombre <span class="text-orange" aria-hidden="true">*</span></label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Ej. Ana Martínez" class="field" enterkeyhint="next">
+              </div>
+
+              <!-- Variedad -->
+              <div>
+                <label for="variedad" class="form-label">Variedad <span class="text-orange" aria-hidden="true">*</span></label>
+                <div class="relative">
+                  <select id="variedad" name="variedad" required class="field appearance-none pr-11">
+                    <option value="" disabled selected>Elige una variedad</option>
+                    <option value="Mango Ataulfo">Mango Ataulfo</option>
+                    <option value="Mango Manila">Mango Manila</option>
+                    <option value="Mango Kent">Mango Kent</option>
+                  </select>
+                  <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+
+              <!-- Cantidad y unidad -->
+              <div class="grid grid-cols-[1fr_7.5rem] gap-3">
+                <div>
+                  <label for="cantidad" class="form-label">Cantidad <span class="text-orange" aria-hidden="true">*</span></label>
+                  <input id="cantidad" name="cantidad" type="number" inputmode="numeric" min="1" step="1" required placeholder="Ej. 5" class="field" enterkeyhint="next">
+                </div>
+                <div>
+                  <label for="unidad" class="form-label">Unidad <span class="text-orange" aria-hidden="true">*</span></label>
+                  <div class="relative">
+                    <select id="unidad" name="unidad" class="field appearance-none px-4 pr-9">
+                      <option value="kg">kg</option>
+                      <option value="cajas">cajas</option>
+                    </select>
+                    <svg class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dirección -->
+              <div>
+                <label for="direccion" class="form-label">Dirección de entrega <span class="text-orange" aria-hidden="true">*</span></label>
+                <textarea id="direccion" name="direccion" rows="3" autocomplete="street-address" required placeholder="Calle, número, colonia y referencias" class="field"></textarea>
+              </div>
+
+              <!-- Botón de envío -->
+              <button type="submit" class="btn-pop flex w-full items-center justify-center gap-2.5 rounded-full border-2 border-leaf bg-orange px-4 py-4 text-[15px] font-bold leading-tight text-leaf shadow-[5px_5px_0_0_#123F2C] sm:px-6 sm:text-lg">
+                <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 sm:h-6 sm:w-6" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enviar pedido por WhatsApp
+              </button>
+
+              <!-- Nota de privacidad -->
+              <p class="flex items-start justify-center gap-2 text-center text-xs leading-relaxed text-leaf/70">
+                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                <span>Al enviar se abrirá WhatsApp con tu pedido escrito. Solo usamos tus datos para coordinar la entrega.</span>
+              </p>
+
+              <!-- Confirmación (se muestra después de enviar) -->
+              <div id="orderFeedback" role="status" aria-live="polite" hidden class="flex items-start gap-3 rounded-2xl border-2 border-leaf bg-[#E4F2D3] p-4">
+                <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-leaf bg-mango text-leaf" aria-hidden="true">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 6.8"/></svg>
+                </span>
+                <div class="text-sm leading-relaxed text-leaf">
+                  <p class="font-bold">Tu pedido está listo.</p>
+                  <p class="mt-0.5">Abrimos WhatsApp en otra pestaña con el mensaje escrito. Si no se abrió, <a id="orderFallback" href="#" target="_blank" rel="noopener noreferrer" class="font-bold underline decoration-orange decoration-2 underline-offset-2">toca aquí para abrirlo</a>.</p>
+                </div>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+  <!-- ============================================================
+       6. FOOTER / CONTACTO
+       ============================================================ -->
+  <footer id="contacto" class="section-dark relative overflow-hidden bg-leaf pb-28 pt-16 text-cream sm:pt-20 lg:pb-10">
+    <div class="pointer-events-none absolute inset-0 bg-dots-light opacity-40" aria-hidden="true"></div>
+
+    <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="grid gap-10 border-b-2 border-cream/15 pb-12 lg:grid-cols-[1.3fr_0.72fr_0.82fr_0.92fr] lg:gap-8">
+
+        <!-- Marca -->
+        <div class="max-w-sm">
+          <a href="#inicio" class="inline-flex items-center gap-3" aria-label="Volver al inicio">
+            <svg viewBox="0 0 64 64" class="h-11 w-11 shrink-0" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="18" fill="#FFC83D" stroke="#123F2C" stroke-width="3.5"/>
+              <path d="M18.5 41.5c-2-9.5 3-19.5 12.2-23.4 8-3.4 14.8.8 14.8 9.6 0 10.4-7 20.2-16.6 21.3-5.8.7-9.7-1.6-10.4-7.5Z" fill="#FF7A2F" stroke="#123F2C" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M38.5 18.5c2.6-6.2 8.7-9.7 15.5-9.5-1.6 7.2-7.4 11.8-15.1 12.2" fill="#2F8F5B" stroke="#123F2C" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M37.8 21.4c-.6-4.7.6-8.8 3.2-12.8" fill="none" stroke="#123F2C" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+            <span class="headline text-[1.45rem] font-extrabold leading-[1.05] text-cream" data-config="businessName">[Nombre de tu negocio]</span>
+          </a>
+          <p class="mt-4 text-[15px] leading-relaxed text-cream/75">
+            Mangos frescos directo del productor. Cosecha del día, trato directo y entrega a domicilio.
+          </p>
+        </div>
+
+        <!-- Ubicación -->
+        <div>
+          <h3 class="footer-title">Ubicación</h3>
+          <p class="mt-3 text-[15px] font-bold text-cream" data-config="city">[Tu ciudad]</p>
+          <p class="mt-1.5 text-sm leading-relaxed text-cream/70">Entrega a domicilio en la ciudad y alrededores. Recolección en huerto, previa cita.</p>
+        </div>
+
+        <!-- Horarios -->
+        <div>
+          <h3 class="footer-title">Horarios</h3>
+          <p class="mt-3 text-sm font-bold text-cream" data-config="hoursWeek">Lun a sáb · 8:00 a 19:00</p>
+          <p class="mt-1 text-sm text-cream/75" data-config="hoursSunday">Dom · 9:00 a 14:00</p>
+          <p class="mt-3 text-sm leading-relaxed text-cream/70">Si escribes fuera de horario, te respondemos a primera hora.</p>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h3 class="footer-title">Contacto</h3>
+          <a href="#" data-wa-msg="Hola, {negocio}. Quiero hacer un pedido de mangos." class="mt-3 inline-flex items-center gap-2.5 rounded-full border-2 border-leaf bg-mango px-4 py-2.5 text-sm font-bold text-leaf shadow-[3px_3px_0_0_#0A2B1D] transition-colors hover:bg-cream">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escríbenos por WhatsApp
+          </a>
+          <p class="mt-3 text-sm leading-relaxed text-cream/70">Pedidos individuales, mayoreo y eventos.</p>
+        </div>
+      </div>
+
+      <!-- Línea legal -->
+      <div class="flex flex-col gap-2 pt-6 text-xs leading-relaxed text-cream/65 sm:flex-row sm:items-center sm:justify-between">
+        <p>© <span data-year>2026</span> <span data-config="businessName">[Nombre de tu negocio]</span>. Todos los derechos reservados.</p>
+        <p>Hecho con sol, mango y buenas manos en <span data-config="city">[Tu ciudad]</span>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp (siempre visible) -->
+  <a href="#" data-wa-msg="Hola, {negocio}. Quiero hacer un pedido de mangos." class="wa-float group fixed bottom-4 right-4 z-30 grid h-12 w-12 place-items-center rounded-full border-2 border-leaf bg-wa text-white shadow-[3px_3px_0_0_#123F2C] transition-transform hover:-translate-y-0.5 sm:bottom-6 sm:right-6 sm:h-16 sm:w-16 sm:shadow-[4px_4px_0_0_#123F2C]" aria-label="Hacer un pedido por WhatsApp">
+    <svg viewBox="0 0 24 24" class="h-7 w-7 sm:h-9 sm:w-9" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tip pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-full border-2 border-leaf bg-paper px-3 py-1.5 text-xs font-bold text-leaf opacity-0 transition-opacity group-hover:opacity-100 lg:block">¿Pedimos tu mango?</span>
+  </a>
+
+</body>
+</html>
